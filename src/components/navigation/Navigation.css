@@ -30,3 +30,10 @@ ul {
     justify-content: space-between;
     align-items: center;
 }
+
+.navlink-active {
+    border-bottom: 1px solid white;
+}
+.navlink-default {
+    border-bottom: 1px solid transparent;
+}
